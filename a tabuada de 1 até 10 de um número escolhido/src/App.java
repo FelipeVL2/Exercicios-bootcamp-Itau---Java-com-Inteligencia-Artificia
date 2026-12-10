@@ -12,9 +12,9 @@ public class App {
             while (value1 <= 0 || value1 >= 11) {
                 System.out.println("Informe um número inteiro entre 1 e 10");
                 while (!scanner.hasNextInt()) {
-                System.out.println("Informe somente números inteiros entre 1 e 10");
-                scanner.next();
-            }    
+                    System.out.println("Informe somente números inteiros entre 1 e 10");
+                    scanner.next();
+                }
                 value1 = scanner.nextInt();
             }
             System.out.printf("A tabuada de %s é\n", value1);
