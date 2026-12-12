@@ -52,13 +52,7 @@ public class main {
 
 #Segunda opção 
 
-ódigo:
-
-
-
 import java.util.Scanner;
-
-
 
 public class Main {
 
