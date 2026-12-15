@@ -10,6 +10,12 @@ public class App {
         System.out.println("São "+ new EUA().convert(brClock));
 
         System.out.println("====Horario Atual===="); 
-
+        var now = LocalTime.now();
+        brClock.setSecond(now.getSecond());
+        brClock.setMinute(now.getMinute());
+        brClock.setHour(now.getHour());
+        System.out.println("São "+ LocalTime.now());
+        System.out.println("============");  
+        System.out.println("São "+ new EUA().convert(brClock));
     }
 }
